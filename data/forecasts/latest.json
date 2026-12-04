@@ -1,11 +1,11 @@
 {
-  "issued_at": "2026-12-03 10:57:00",
-  "origin": "2026-12-03 00:00:00",
-  "target_day": "2026-12-04",
+  "issued_at": "2026-12-04 13:30:00",
+  "origin": "2026-12-04 00:00:00",
+  "target_day": "2026-12-05",
   "horizon_steps": 96,
   "direct": false,
-  "weather_issued_at": "2026-12-03 10:00:00",
-  "aemo_run_time": "2026-12-03 10:31:15",
+  "weather_issued_at": "2026-12-04 13:00:00",
+  "aemo_run_time": "2026-12-04 12:32:54",
   "models": "2026-12-03T00:57:21+00:00",
   "timezone": "AEST (UTC+10, no DST), interval-ending"
 }
